@@ -27,7 +27,10 @@ Go to https://cloud.ontampa.dev in a web browser and click on "OAuth Provider" "
 <img alt="image" src="https://github.com/user-attachments/assets/b95374be-1a1d-4604-b337-7985093adf85" />
 
 Once you go through the oh so fun security challenges you will arive in asgard....no sorry, you will arive at the default develeoper
-from page. 
+home page. Like so
+
+<img alt="image" src="https://github.com/user-attachments/assets/e0eef804-bf08-41d2-983b-8b3f4f738990" />
+
 
 
 
