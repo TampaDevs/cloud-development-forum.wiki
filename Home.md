@@ -31,7 +31,13 @@ home page. Like so
 
 <img alt="image" src="https://github.com/user-attachments/assets/e0eef804-bf08-41d2-983b-8b3f4f738990" />
 
+After you've logged in lets get you started walking through a basic deployment. Look to the top right of the console and click on the circle with a question mark encased. 
 
+<img alt="image" src="https://github.com/user-attachments/assets/3c7a3093-fa7d-4099-a55e-3a6f7f914816" />
+
+Click on "QuickStarts" where you can learn how to create, import, and run applications with step-by-step instructions and tasks.
+
+<img alt="image" src="https://github.com/user-attachments/assets/23bc6a85-e419-4aff-915e-3720e49f2d34" />
 
 
 
