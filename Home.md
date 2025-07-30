@@ -12,21 +12,23 @@
   <img src="https://www.tampadevs.com/_assets/misc/logos/tampa-devs.svg" width="20%"/>
 </p>
 
----
+[Console]: https://cloud.ontampa.dev
+[Getting-Started]: https://github.com/TampaDevs/cloud-development-forum/wiki/Getting-Started
+[tdevs-about]: https://www.tampadevs.com/about
+
 - Gaspar Cluster
-  - Console: https://cloud.ontampa.dev
-  - API: https://api.gaspar.ontampa.dev:6443
+  - [Open Console][Console]
+  - api.gaspar.ontampa.dev:6443
 ---  
 
 FAQ 
 
-1. How do I get access?
-
-   Show up to a meetup and ask a Tampa Devs member for access, No credit card required :smile: . 
+1. How do I get access?  
+   Show up to a meetup and ask a Tampa Devs member ( see the [about][tdevs-about] page ) for access, No credit card required :smile: . 
 
 2. Great I attended a meetup and got access, now how do I login? 
 
-Go to https://cloud.ontampa.dev in a web browser and click on "OAuth Provider" "Github".
+[Open the Console][Console] in a web browser and click on "OAuth Provider" "Github".
 
 <img alt="image" src="https://github.com/user-attachments/assets/b95374be-1a1d-4604-b337-7985093adf85" />
 
@@ -43,5 +45,4 @@ Click on `QuickStarts` where you can learn how to create, import, and run applic
 
 <img alt="image" src="https://github.com/user-attachments/assets/23bc6a85-e419-4aff-915e-3720e49f2d34" />  
 
-  
-Next [goto Getting started](https://github.com/TampaDevs/cloud-development-forum/wiki/Getting-Started)
+Next [Go to Getting started][Getting-Started]  
