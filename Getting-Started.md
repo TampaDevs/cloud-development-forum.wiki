@@ -28,11 +28,11 @@
    
    Top right hand corner, select the question mark and a drop down box will appear.  
 
-<img align="center" width="400" height="615" alt="image" src="https://github.com/user-attachments/assets/0be1083a-16d7-4b8d-8348-484ae70cea76" />
+<img alt="image" src="https://github.com/user-attachments/assets/3c7a3093-fa7d-4099-a55e-3a6f7f914816" />
 
 In the next screen select the hyperlink for the OC binary appropriate for you operating system.  
 
-<img align="center" width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/186b7350-3181-4e24-9df0-e584a057fc05" />
+<img align="center" alt="image" src="https://github.com/user-attachments/assets/186b7350-3181-4e24-9df0-e584a057fc05" />
 
 But you can also use the `kubectl` described in as described in [reference/kubectl](https://kubernetes.io/docs/reference/kubectl)
 and [kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference). 
