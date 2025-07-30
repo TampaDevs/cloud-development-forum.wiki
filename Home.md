@@ -38,6 +38,3 @@ After you've logged in lets get you started walking through a basic deployment. 
 Click on "QuickStarts" where you can learn how to create, import, and run applications with step-by-step instructions and tasks.
 
 <img alt="image" src="https://github.com/user-attachments/assets/23bc6a85-e419-4aff-915e-3720e49f2d34" />
-
-
-
