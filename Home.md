@@ -15,6 +15,7 @@
 [Console]: https://cloud.ontampa.dev
 [Getting-Started]: https://github.com/TampaDevs/cloud-development-forum/wiki/Getting-Started
 [tdevs-about]: https://www.tampadevs.com/about
+[access-request]: https://github.com/TampaDevs/cloud-development-forum/issues/new?template=tampa-devs-cloud-user-addition.md
 
 - Gaspar Cluster
   - [Open Console][Console]
@@ -24,7 +25,10 @@
 FAQ 
 
 1. How do I get access?  
-   Show up to a meetup and ask a Tampa Devs member ( see the [about][tdevs-about] page ) for access, No credit card required :smile: . 
+   There are currently only two ways to get access to the Tampa Devs Cloud.
+     1. Show up to a meetup and ask a Tampa Devs member ( see the [about][tdevs-about] page, No credit card required :smile: ). 
+     2. You create a [request](access-request) in this repo, fill out the template and then a `cloud-admin` will be notified. The only 
+        prerequisite is a member of Tampa Devs needs to vouch for you, due to the potential for abuse.
 
 2. Great I attended a meetup and got access, now how do I login? 
 
