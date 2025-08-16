@@ -1,24 +1,30 @@
 
 
 [create-a-quickstart]: https://docs.okd.io/latest/web_console/creating-quick-start-tutorials.html
+[okd-project]: https://github.com/okd-project/okd
+[quick-reference]: https://kubernetes.io/docs/reference/kubectl/quick-reference
+[reference/kubectl]: https://kubernetes.io/docs/reference/kubectl
+[kube-docs-concepts]: https://kubernetes.io/docs/concepts
+[okd-working-on-projects]: https://docs.okd.io/4.18/applications/index.html
+[rhosp]: https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform
+[okd-io]: okd.io
 
 1. What is the Tampa Devs Cloud based on?  
-   The Tampa Devs Cloud is based on an upstream project called [Open Kubernetes Distribution (OKD)](okd.io) 
+   The Tampa Devs Cloud is based on an upstream project called [Open Kubernetes Distribution (OKD)][okd-io]
 
 2. Is there an Enterprise version of OKD?   
    Yes there is, the Enterprise version of OKD 
-   is [Red Hat Openshift Container Platform](https://www.redhat.com/en/technologies/cloud-computing/openshift/container-platform). 
+   is [Red Hat Openshift Container Platform][rhosp]
 
 3. Okay, I have no idea how to use kubernetes or even OKD, how do I get started? 
 
    This is a great question, the best path to get started depends on the preferred method of learning
 
    1. Via documentation?  
-      a. [kubernetes | basic concepts](https://kubernetes.io/docs/concepts)  
-      b. [OKD | Working on projects](https://docs.okd.io/4.18/applications/index.html)  
+      a. [kubernetes | basic concepts][kube-docs-concepts]
+      b. [OKD | Working on projects][okd-working-on-projects]
    2. Via AI chat providers?  
       a. Ask questions like "How do I run a database in OKD" 
-
 
 <img align="center" width="898" height="526" alt="image" src="https://github.com/user-attachments/assets/abda78eb-5a8c-4115-b7bc-e5ae4eb244f0" />
 
@@ -38,11 +44,11 @@ In the next screen select the hyperlink for the OC binary appropriate for you op
 
 <img align="center" alt="image" src="https://github.com/user-attachments/assets/186b7350-3181-4e24-9df0-e584a057fc05" />
 
-But you can also use the `kubectl` described in as described in [reference/kubectl](https://kubernetes.io/docs/reference/kubectl)
-and [kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference). 
+But you can also use the `kubectl` described in as described in [reference/kubectl][https://kubernetes.io/docs/reference/kubectl]
+and [kubectl Quick Reference][quick-reference]. 
 
 6. How do I contribute? 
    There are a couple of different ways to contributes
-   1. Mostly by using the platform, and contributing to the [upstream OKD project](https://github.com/okd-project/okd)
-   2. As you learn how to do things and want to share that information, you can create a [quickstart](create-a-quickstart)
+   1. Mostly by using the platform, and contributing to the [upstream OKD project](okd-project)
+   2. As you learn how to do things and want to share that information, you can create a [quickstart][create-a-quickstart]
       submit then submit a pull request in this repo to be added to the cloud repo.
