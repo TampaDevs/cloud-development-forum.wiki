@@ -1,3 +1,5 @@
+
+
 [create-a-quickstart]: https://docs.okd.io/latest/web_console/creating-quick-start-tutorials.html
 
 1. What is the Tampa Devs Cloud based on?  
@@ -42,5 +44,5 @@ and [kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick
 6. How do I contribute? 
    There are a couple of different ways to contributes
    1. Mostly by using the platform, and contributing to the [upstream OKD project](https://github.com/okd-project/okd)
-   2. As you learn how to do things and want to share that information, you can create a [quickstart](create-a-quickstart), 
+   2. As you learn how to do things and want to share that information, you can create a [quickstart](create-a-quickstart)
       submit then submit a pull request in this repo to be added to the cloud repo.
