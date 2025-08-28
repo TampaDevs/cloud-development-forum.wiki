@@ -8,5 +8,5 @@ For example the quickstart displayed in
 is rendered from [console-quickstarts/quickstart-ontampa-dev-node-with-s2i.yaml](https://github.com/TampaDevs/cloud-development-forum/blob/main/console-quickstarts/quickstart-ontampa-dev-node-with-s2i.yaml)
 
 
-Reference 
-[1] [Creating quick start tutorials in the web console](https://docs.okd.io/4.18/web_console/creating-quick-start-tutorials.html)
+Reference  
+[1] [Creating quick start tutorials in the web console](https://docs.okd.io/4.18/web_console/creating-quick-start-tutorials.html)  
