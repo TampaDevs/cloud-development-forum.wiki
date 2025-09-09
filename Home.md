@@ -34,19 +34,23 @@ FAQ
 
 [Open the Console][Console] in a web browser and click on "OAuth Provider" "Github".
 
+[Figure 1] 
 <img alt="image" src="https://github.com/user-attachments/assets/b95374be-1a1d-4604-b337-7985093adf85" />
 
-Once you go through the oh so fun security challenges you will arive at the default develeoper home page. Like so
+Once you go through the security challenges you will arive at the default develeoper home page.
 
+[Figure 2] 
 <img alt="image" src="https://github.com/user-attachments/assets/e0eef804-bf08-41d2-983b-8b3f4f738990" />
 
 After you've logged in, lets get you started walking through a basic deployment. Look to the top right of the console and  
 click on the circle with a question mark encased. 
 
+[Figure 3] 
 <img alt="image" src="https://github.com/user-attachments/assets/3c7a3093-fa7d-4099-a55e-3a6f7f914816" />
 
-Click on `QuickStarts` where you can learn how to create, import, and run applications with step-by-step instructions and tasks.
+Click on `QuickStarts` ( shown in [Figure 4] ) where you can learn how to create, import, and run applications with step-by-step instructions and tasks.
 
+[Figure 4] 
 <img alt="image" src="https://github.com/user-attachments/assets/8d2b8c0c-deaf-4775-9805-67637158def3" />
 
 Next [Go to Getting started][Getting-Started]  
