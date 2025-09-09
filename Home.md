@@ -32,7 +32,7 @@ FAQ
 
 2. Great I attended a meetup and got access, now how do I login? 
 
-[Open the Console][Console] in a web browser and click on "OAuth Provider" "Github".
+[Open the Console][Console] in a web browser and click on  "Github".
 
 [Figure 1] 
 <img alt="image" src="https://github.com/user-attachments/assets/b95374be-1a1d-4604-b337-7985093adf85" />
