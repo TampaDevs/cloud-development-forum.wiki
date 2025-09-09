@@ -47,6 +47,6 @@ click on the circle with a question mark encased.
 
 Click on `QuickStarts` where you can learn how to create, import, and run applications with step-by-step instructions and tasks.
 
-<img alt="image" src="https://github.com/user-attachments/assets/23bc6a85-e419-4aff-915e-3720e49f2d34" />  
+<img alt="image" src="https://github.com/user-attachments/assets/8d2b8c0c-deaf-4775-9805-67637158def3" />
 
 Next [Go to Getting started][Getting-Started]  
