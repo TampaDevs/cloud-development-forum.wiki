@@ -32,14 +32,13 @@
 <img align="center" width="898" height="526" alt="image" src="https://github.com/user-attachments/assets/abda78eb-5a8c-4115-b7bc-e5ae4eb244f0" />
 
 
-4. What is the difference between kubernetes versus OKD/Openshift?  
+4. What is the difference between Kubernetes,OKD or Openshift?  
    
-   OKD/Openshift is a kubernetes distribution, its a method of managing kubernetes clusters. Whereas kubernetes is 
-   the layer below OKD/Openshift
+   At the core you have Kubernetes, which provides the engine to cluster together highly available applications. OKD and Openshift are a Kubernetes distributions that are used to manage Kubernetes clusters.
 
 5. Where Can I find the install tools?  
    
-   Top right hand corner, select the question mark and a drop down box will appear.  
+   Once you login to the console, look at the top right hand corner, select the question mark and a drop down box will appear.  
 
 <img alt="image" src="https://github.com/user-attachments/assets/3c7a3093-fa7d-4099-a55e-3a6f7f914816" />
 
@@ -47,11 +46,9 @@ In the next screen select the hyperlink for the OC binary appropriate for you op
 
 <img align="center" alt="image" src="https://github.com/user-attachments/assets/186b7350-3181-4e24-9df0-e584a057fc05" />
 
-But you can also use the `kubectl` described in as described in [reference/kubectl][https://kubernetes.io/docs/reference/kubectl]
-and [kubectl Quick Reference][kube-quick-reference]. 
+But you can also use the `kubectl`as described in [reference/kubectl][https://kubernetes.io/docs/reference/kubectl]and [kubectl Quick Reference][kube-quick-reference]. 
 
 6. How do I contribute? 
    There are a couple of different ways to contributes
    1. Mostly by using the platform, and contributing to the [upstream OKD project][okd-project]
-   2. As you learn how to do things and want to share that information, you can create a [quickstart][okd-create-a-quickstart]
-      submit then submit a pull request in this repo to be added to the cloud repo.
+   2. As you learn how to do things and want to share that information, you can create a [quickstart][okd-create-a-quickstart] then submit a pull request to be added to the cloud repo.
