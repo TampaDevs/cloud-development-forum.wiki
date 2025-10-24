@@ -51,4 +51,4 @@ But you can also use the `kubectl`as described in [reference/kubectl][https://ku
 6. How do I contribute? 
    There are a couple of different ways to contributes
    1. Mostly by using the platform, and contributing to the [upstream OKD project][okd-project]
-   2. As you learn how to do things and want to share that information, you can create a [quickstart][okd-create-a-quickstart] then submit a pull request to be added to the cloud repo.
+   2. As you learn how to do things and want to share that information, you can create a [quickstart][okd-create-a-quickstart] then submit a pull request to be added to the Tampa Devs Cloud.
